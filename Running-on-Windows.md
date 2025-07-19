@@ -1,7 +1,7 @@
 Here’s a quick guide for installing Node.js on Windows and setting up a daily cron-like scheduled task to run your zap2xml script with the required arguments:
 
 1. Install Node.js on Windows
-    1. Go to the official Node.js website: [https://nodejs.org/](vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
+    1. Go to the official Node.js website: https://nodejs.org
     2. Download the LTS (Recommended) Windows Installer.
     3. Run the installer and follow the prompts (accept defaults).
 2. Install zap2xml dependencies and build
