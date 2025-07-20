@@ -1,6 +1,6 @@
-Here’s a quick guide for installing Node.js on Raspberry Pi (Raspbian OS) and setting up a daily scheduled task to run your zap2xml script with the required arguments:
+Here’s a quick guide for installing Node.js on Linux and Raspberry Pi (Raspbian OS) and setting up a daily scheduled task to run your zap2xml script with the required arguments:
 
-1. Install Node.js on Raspberry Pi
+1. Installing Node.js
     1. Open Terminal.
     2. Update your package list:
         ```bash
@@ -55,4 +55,4 @@ chmod +x run-zap2xml.sh
         ```
     3. Save and exit.
 
-This will run your zap2xml script once a day with your specified arguments on your Raspberry Pi.
+This will run your zap2xml script once a day with your specified arguments on your Linux machine or Raspberry Pi.
